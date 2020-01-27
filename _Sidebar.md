@@ -27,14 +27,3 @@
   * [[Theatre of Blood]]
   * [[Vorkath]]
   * [[Zone Indicators]]
-* **Developer's Guide**
-  * **Setting up development environment**
-    * [[Building with IntelliJ IDEA]]
-    * [[Code Conventions]]
-  * **Using Git with SanLite**
-    * [[Beginner's Guide To Git]]
-    * [[Git Cheat Sheet]]
-  * [[Working with client scripts]]
-  * [[Creating plugin config panels]]
-  * [[Using the client developer tools]]
-  * [[VarPlayers, VarBits, and VarClients]]
