@@ -27,4 +27,5 @@
   * [[The Gauntlet]]
   * [[Theatre of Blood]]
   * [[Vorkath]]
+  * [[Widget Overlays]]
   * [[Zone Indicators]]
