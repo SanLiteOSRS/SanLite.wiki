@@ -1,6 +1,6 @@
 ## What is SanLite?
 SanLite is an fully open source Old School RuneScape client based on the popular client RuneLite. 
-It offers more features than the base RuneLite client which can be found under the features section of the wiki
+It offers more features than the base RuneLite client which can be found under the features section of the wiki.
 
 ## How can I download SanLite?
 A guide on how to download and install the client can be found in the download channel of our [Discord](https://discord.gg/hNgWmk6).
