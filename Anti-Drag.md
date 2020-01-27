@@ -1,0 +1,4 @@
+## Keybind anti drag
+Allows you to set a delay before an item in the inventory drags if holding a keybind of your choice.
+
+![](https://camo.githubusercontent.com/b0cfbcbe354e325a958798efd5de8a29f5e61b03/68747470733a2f2f7468756d62732e6766796361742e636f6d2f446566656e736976654c617267654175737472616c69616e73696c6b79746572726965722d73697a655f726573747269637465642e676966)
