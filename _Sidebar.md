@@ -6,7 +6,7 @@
   * [[Disable Hardware Acceleration]]
   * [[Change DPI Scaling (Windows)]]
   * [[General Features]]
-  * **Plugin Configuration**
+  * **Features**
     * [[Alchemical Hydra]]
 * **Developer's Guide**
   * **Setting up development environment**
