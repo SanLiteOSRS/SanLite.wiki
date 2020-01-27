@@ -5,14 +5,13 @@
   * [[Troubleshooting problems with the client]]
   * [[Disable Hardware Acceleration]]
   * [[Change DPI Scaling (Windows)]]
-  * [[General Features]]
-  * **Features**
-    * [[Alchemical Hydra]]
-    * [[Anti Drag]]
-    * [[Cerberus]]
-    * [[Clan Caller Indicators]]
-    * [[Combat Tick Counter]]
-    * [[Corporeal Beast]]
+* **Features**
+  * [[Alchemical Hydra]]
+  * [[Anti Drag]]
+  * [[Cerberus]]
+  * [[Clan Caller Indicators]]
+  * [[Combat Tick Counter]]
+  * [[Corporeal Beast]]
 * **Developer's Guide**
   * **Setting up development environment**
     * [[Building with IntelliJ IDEA]]
