@@ -8,6 +8,11 @@
   * [[General Features]]
   * **Features**
     * [[Alchemical Hydra]]
+    * [[Anti Drag]]
+    * [[Cerberus]]
+    * [[Clan Caller Indicators]]
+    * [[Combat Tick Counter]]
+    * [[Corporeal Beast]]
 * **Developer's Guide**
   * **Setting up development environment**
     * [[Building with IntelliJ IDEA]]
