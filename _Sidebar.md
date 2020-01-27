@@ -12,11 +12,26 @@
   * [[Clan Caller Indicators]]
   * [[Combat Tick Counter]]
   * [[Corporeal Beast]]
+  * [[Demonic Gorillas]]
+  * [[Developer Tools]]
+  * [[Fight Cave]]
+  * [[Extra GPU options]]
+  * [[Instance Reloader]]
+  * [[Menu Entry Swapper]]
+  * [[Player Indicators]]
+  * [[Player Scouter]]
+  * [[Reorder Prayers]]
+  * [[Runecrafting]]
+  * [[Spell Effect Timers]]
+  * [[The Gauntlet]]
+  * [[Theatre of Blood]]
+  * [[Vorkath]]
+  * [[Zone Indicators]]
 * **Developer's Guide**
   * **Setting up development environment**
     * [[Building with IntelliJ IDEA]]
     * [[Code Conventions]]
-  * **Using Git with RuneLite**
+  * **Using Git with SanLite**
     * [[Beginner's Guide To Git]]
     * [[Git Cheat Sheet]]
   * [[Working with client scripts]]
