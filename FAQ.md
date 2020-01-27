@@ -11,7 +11,7 @@ SanLite uses a different locations to save your settings than RuneLite.
 A guide to import your RuneLite settings to SanLite can be found in the download channel of our [Discord](https://discord.gg/hNgWmk6).
 
 ## How can I report an issue with the client?
-If you have an issue with the client you can create an [issue](https://github.com/SanLiteOSRS/SanLite/issues/new?template=Bug_report.md)on our official repository.
+If you have an issue with the client you can create an [issue](https://github.com/SanLiteOSRS/SanLite/issues/new?template=Bug_report.md) on our official repository.
 Any others questions about the client can be asked in the support channel of our [Discord](https://discord.gg/hNgWmk6). 
 
 ## Where can I make a suggestion?
