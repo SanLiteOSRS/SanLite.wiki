@@ -3,4 +3,4 @@ When enabled, this will allow you to reorder your prayers in the prayer tab and 
 
 _To reset the order back to default, click the 'Reset' button in the Reorder Prayers Configuration._
 
-![](https://gfycat.com/GlitteringPotableArmedcrab)
+https://gfycat.com/GlitteringPotableArmedcrab
