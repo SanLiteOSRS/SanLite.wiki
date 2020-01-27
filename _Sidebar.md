@@ -8,6 +8,7 @@
 * **Features**
   * [[Alchemical Hydra]]
   * [[Anti Drag]]
+  * [[Bank]]
   * [[Cerberus]]
   * [[Clan Caller Indicators]]
   * [[Combat Tick Counter]]
